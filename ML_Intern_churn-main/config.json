@@ -1,0 +1,17 @@
+{
+    "project_name": "Customer Churn Predictor",
+    "dataset_path": "data/customer_churn.csv",
+    "target_column": "churn",
+    "test_size": 0.2,
+    "random_state": 42,
+    "models": [
+        "LogisticRegression",
+        "RandomForest",
+        "XGBoost"
+    ],
+    "metric_threshold": {
+        "accuracy": 0.8,
+        "f1": 0.75
+    },
+    "artifacts_dir": "artifacts"
+}

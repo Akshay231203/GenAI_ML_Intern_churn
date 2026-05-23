@@ -1,0 +1,51 @@
+================================================================
+ML INTERN — SAMPLE PROMPTS FOR THIS PROJECT
+================================================================
+Copy-paste these into ML Intern CLI after starting it.
+================================================================
+
+
+PROMPT 1 — Run the full pipeline
+---------------------------------
+Run the customer churn prediction project:
+1) First run data_loader.py to generate the dataset
+2) Then run train.py to train models and save artifacts
+3) Then run predict.py to test a sample prediction
+Report any errors and fix them automatically.
+
+
+PROMPT 2 — Improve the model
+------------------------------
+Improve the churn prediction model:
+- Add XGBoost or GradientBoosting as a third model
+- Do hyperparameter tuning (GridSearch or RandomizedSearch) for RandomForest
+- Add feature importance plot and save to artifacts/
+- Update metrics.txt with improved results
+Keep everything reproducible with random_state=42.
+
+
+PROMPT 3 — Add visualizations
+-------------------------------
+Add the following visualizations to the project and save them in artifacts/:
+- Churn distribution bar chart
+- Correlation heatmap of numeric features
+- ROC curve comparison of all models
+- Feature importance bar chart (top 10 features)
+Make all plots clean, labeled, and publication-ready.
+
+
+PROMPT 4 — Natural Language to Python modelling (generic)
+----------------------------------------------------------
+I have a CSV file at data/customer_churn.csv.
+The target column is "churn" (binary classification).
+Build a complete ML pipeline:
+- Load and explore the data
+- Handle missing values and encode categoricals
+- Train at least 3 different models
+- Evaluate with accuracy, F1, precision, recall, ROC-AUC
+- Save the best model and a detailed report
+- Suggest next steps to improve performance
+Write everything as clean, modular Python scripts.
+
+
+================================================================
